@@ -1,4 +1,4 @@
-# FinTrust Backend API
+# Finova-X: Invoice Financing Backend
 
 Production-ready fintech backend for invoice management with blockchain audit trail, IPFS storage, and role-based access control.
 
